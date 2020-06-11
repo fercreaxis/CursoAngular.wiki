@@ -30,6 +30,10 @@ Extensiones de Visual Studio Recomendadas
 - Http Requests
 - Authentication
 - Route Protection
-- Import Libraries
+
+Libraries and Extras
+- Angular Material
+- fullcalendar.io
+- Google Maps
 - Connect to SQL Server via API
 - Connect to Firebase Server via API
