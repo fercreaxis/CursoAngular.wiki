@@ -1,0 +1,11 @@
+# Bienvenidos al curso
+
+### Requerimientos Previos
+
+- [Node.js](https://nodejs.org/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Angular CLI)(https://cli.angular.io/)
+
+Extensiones de Visual Studio Recomendadas
+- [Angular Essentials v9](https://marketplace.visualstudio.com/items?itemName=johnpapa.angular-essentials)
+
