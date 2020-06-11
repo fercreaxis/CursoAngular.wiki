@@ -31,7 +31,7 @@ Extensiones de Visual Studio Recomendadas
 - Authentication
 - Route Protection
 
-Libraries and Extras
+### Libraries and Extras
 - Angular Material
 - fullcalendar.io
 - Google Maps
