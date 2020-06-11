@@ -33,6 +33,7 @@ Extensiones de Visual Studio Recomendadas
 
 ### Libraries and Extras
 - Angular Material
+- Bootstrap
 - fullcalendar.io
 - Google Maps
 - Connect to SQL Server via API
