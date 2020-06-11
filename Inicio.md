@@ -9,3 +9,27 @@
 Extensiones de Visual Studio Recomendadas
 - [Angular Essentials v9](https://marketplace.visualstudio.com/items?itemName=johnpapa.angular-essentials)
 
+## Temario
+- Introduccion
+- Partes de un Proyecto
+- Components
+- Lifecycle Hooks
+- Routing
+- Models
+- Databinding
+- ngIf
+- ngFor
+- ngClass
+- Event Binding
+- @ViewChild
+- Custom Directives
+- Services
+- Dependency Injection
+- Observables
+- Forms
+- Http Requests
+- Authentication
+- Route Protection
+- Import Libraries
+- Connect to SQL Server via API
+- Connect to Firebase Server via API
