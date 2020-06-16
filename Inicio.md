@@ -23,13 +23,15 @@ Extensiones de Visual Studio Recomendadas
 - Routing
 - Lifecycle Hooks
 - Models
-
+### Clase 3 
+- Directives 
 - ngIf
 - ngFor
 - ngClass
-- Event Binding
+### Clase 4
 - @ViewChild
 - Custom Directives
+
 - Services
 - Dependency Injection
 - Observables
