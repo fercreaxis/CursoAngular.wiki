@@ -12,11 +12,18 @@ Extensiones de Visual Studio Recomendadas
 ## Temario
 - Introduccion
 - Partes de un Proyecto
+Clase 1
 - Components
-- Lifecycle Hooks
-- Routing
-- Models
 - Databinding
+  - String Interpolation
+  - Property Binding
+  - Two Way DataBinding
+  - Event Binding
+Clase 2
+- Routing
+- Lifecycle Hooks
+- Models
+
 - ngIf
 - ngFor
 - ngClass
