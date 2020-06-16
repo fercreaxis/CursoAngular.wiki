@@ -12,14 +12,14 @@ Extensiones de Visual Studio Recomendadas
 ## Temario
 - Introduccion
 - Partes de un Proyecto
-Clase 1
+### Clase 1
 - Components
 - Databinding
   - String Interpolation
   - Property Binding
   - Two Way DataBinding
   - Event Binding
-Clase 2
+### Clase 2
 - Routing
 - Lifecycle Hooks
 - Models
