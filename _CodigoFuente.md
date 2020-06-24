@@ -1,0 +1,1 @@
+[Clase 3: Models y Directivas Estructurales](https://drive.google.com/file/d/1u3SbLimw9gQurkVamDBAboa9DSFFUkbd/view?usp=sharing)
