@@ -30,6 +30,8 @@ Extensiones de Visual Studio Recomendadas
 - ngClass
 
 ### Clase 5 (30 de Junio 2020)
+- Routerlink
+- Un poco de CSS (Menu Inicio y Botones de Retorno)
 - Lifecycle Hooks
 - @Input
 - @Output
