@@ -18,17 +18,23 @@ Extensiones de Visual Studio Recomendadas
   - String Interpolation
   - Property Binding
   - Two Way DataBinding
-  - Event Binding
 ### Clase 2
-- Routing
-- Lifecycle Hooks
-- Models
+  - Event Binding
 ### Clase 3 
+- Routing
+- Models
+### Clase 4
 - Directives 
 - ngIf
 - ngFor
 - ngClass
-### Clase 4
+
+### Clase 5 (30 de Junio 2020)
+- Lifecycle Hooks
+- @Input
+- @Output
+
+### Clase 6 (2 de Julio 2020)
 - @ViewChild
 - Custom Directives
 
