@@ -36,8 +36,9 @@ Extensiones de Visual Studio Recomendadas
 
 ### Clase 6 (2 de Julio 2020)
 - @ViewChild
-- Custom Directives
+- Angular Material
 
+- Custom Directives
 - Services
 - Dependency Injection
 - Observables
