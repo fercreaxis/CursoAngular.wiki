@@ -7,3 +7,5 @@
 [Codigo Clase 4, 25 de Junio](https://drive.google.com/file/d/1KqYNItnNRUANcoSI2zJxUxrcna1Ez5Gs/view?usp=sharing)
 
 [Codigo Clase 5, 30 de Junio](https://drive.google.com/file/d/1EOVk2EZM5ZafoiY9G2jRFP1Sx7lvb51A/view?usp=sharing)
+
+[Codigo Clase 5, 02 de Julio](https://drive.google.com/file/d/14_Mp5Mn3wlFqFfcGJYPohNw2f8bUV10b/view?usp=sharing)
