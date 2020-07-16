@@ -38,6 +38,8 @@ Extensiones de Visual Studio Recomendadas
 
 ### Clase 6 (2 de Julio 2020)
 - @ViewChild
+
+### Clase 9 (16 de Julio 2020)
 - Angular Material
 
 ### Siguientes Clases
